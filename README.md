@@ -1,4 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vignesh%20V&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20AWS%20%7C%20Kubernetes%20%7C%20Terraform%20%7C%20CI%2FCD&descAlignY=62&descSize=16" width="100%"/>
+<div align="center">
+
+# 👋 Hi, I'm Vignesh V
+### Cloud & DevOps Engineer | AWS · Kubernetes · Terraform · CI/CD
+
+</div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
@@ -137,7 +142,7 @@ print(me.motto())
 ## 🏆 Trophy Wall
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Inxanae&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Inxanae&theme=tokyonight&no-frame=true&no-bg=true&row=2&column=4&margin-w=4" alt="Trophies"/>
 </div>
 
 ---
@@ -214,4 +219,7 @@ print(me.motto())
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+<div align="center">
+  <br/>
+  <i>⚡ "Automate everything. Scale infinitely." — Vignesh V</i>
+</div>
