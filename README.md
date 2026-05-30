@@ -9,14 +9,14 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=vigneshv&label=Profile+Views&color=70a5fd&style=flat-square" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=Inxanae&label=Profile+Views&color=70a5fd&style=flat-square" alt="Profile Views"/>
   <a href="mailto:vignesh.vellaidurai@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   <a href="https://linkedin.com/in/vignesh-vellaidurai">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/vigneshv">
+  <a href="https://github.com/Inxanae">
     <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </div>
@@ -108,11 +108,11 @@ print(me.motto())
 ## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/vigneshv">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vigneshv&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+  <a href="https://github.com/Inxanae">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Inxanae&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
   </a>
-  <a href="https://github.com/vigneshv">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshv&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+  <a href="https://github.com/Inxanae">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inxanae&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
   </a>
 </div>
 
@@ -121,7 +121,7 @@ print(me.motto())
 ## 🔥 GitHub Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=vigneshv&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=Inxanae&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
 </div>
 
 ---
@@ -129,7 +129,7 @@ print(me.motto())
 ## 📈 Activity Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vigneshv&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Inxanae&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph"/>
 </div>
 
 ---
@@ -137,7 +137,7 @@ print(me.motto())
 ## 🏆 Trophy Wall
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vigneshv&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Inxanae&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/>
 </div>
 
 ---
@@ -164,10 +164,10 @@ print(me.motto())
 
 | Project | Stack | Highlights |
 |:--------|:------|:-----------|
-| [**☸️ Kubernetes Three-Tier on AWS EKS**](https://github.com/vigneshv) | Kubernetes · EKS · Terraform · Helm · GitHub Actions · React · Spring Boot · PostgreSQL | Production-grade 3-tier arch; HPA + rolling updates; **70% faster deployments** via CI/CD |
-| [**🤖 AI Cloud Cost Optimizer**](https://github.com/vigneshv) | Python · Streamlit · AWS Cost Explorer · Prophet | Time-series forecasting; anomaly detection engine; real-time billing dashboard |
-| [**🐳 Dockerized React + NGINX + Kubernetes**](https://github.com/vigneshv) | Docker · NGINX · Docker Compose · Kubernetes · NGINX Ingress | Multi-app reverse proxy; path-based routing (/app1, /app2); extended to K8s with Ingress Controller |
-| [**⚙️ DevOps E-Commerce Microservice on ECS Fargate**](https://github.com/vigneshv) | Java · Spring Boot · Docker · Terraform · ECS Fargate · ECR · GitHub Actions | Full CI/CD pipeline; modular Terraform; ALB traffic routing; remote S3 state |
+| [**☸️ Kubernetes Three-Tier on AWS EKS**](https://github.com/Inxanae) | Kubernetes · EKS · Terraform · Helm · GitHub Actions · React · Spring Boot · PostgreSQL | Production-grade 3-tier arch; HPA + rolling updates; **70% faster deployments** via CI/CD |
+| [**🤖 AI Cloud Cost Optimizer**](https://github.com/Inxanae) | Python · Streamlit · AWS Cost Explorer · Prophet | Time-series forecasting; anomaly detection engine; real-time billing dashboard |
+| [**🐳 Dockerized React + NGINX + Kubernetes**](https://github.com/Inxanae) | Docker · NGINX · Docker Compose · Kubernetes · NGINX Ingress | Multi-app reverse proxy; path-based routing (/app1, /app2); extended to K8s with Ingress Controller |
+| [**⚙️ DevOps E-Commerce Microservice on ECS Fargate**](https://github.com/Inxanae) | Java · Spring Boot · Docker · Terraform · ECS Fargate · ECR · GitHub Actions | Full CI/CD pipeline; modular Terraform; ALB traffic routing; remote S3 state |
 
 </div>
 
